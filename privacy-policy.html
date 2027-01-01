@@ -38,7 +38,7 @@
                 <li>User roles and permissions</li>
                 <li>Join/leave timestamps</li>
                 <li>Configured welcome and goodbye messages may show your username. A server manager can request role coverage counts. Arbiter checks the roster and returns aggregate totals privately.</li>
-                <li>In Coding, members can opt into a visible game role. Arbiter checks the current activity against the configured game, stores the game and role configuration, and keeps participation in memory until restart or opt-out. Use the leave subcommand to withdraw. Discord may retain role changes in its audit log. Private counting rounds check numeric posts and remember the latest accepted turn in memory for up to 15 minutes. Archiving a thread does not delete its messages.</li>
+                <li>In Coding, members can opt into a visible game role. Arbiter checks the current activity against the configured game, stores the game and role configuration, and keeps participation in memory until restart or opt-out. Use the leave subcommand to withdraw. Discord may retain role changes in its audit log. In the public counting channel selected by an administrator, Arbiter checks whole-number posts. Production stores the channel ID, next number, last accepted account ID and latest processed number-post ID in encrypted storage. The current turn replaces the previous turn. Resetting clears the previous player. Disabling counting removes the game state without deleting Discord posts. The test bot saves only the selected channel and keeps turns in memory.</li>
             </ul>
 
             <h4>1.3 Usage Data</h4>
