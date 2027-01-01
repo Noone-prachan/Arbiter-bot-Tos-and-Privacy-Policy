@@ -31,7 +31,10 @@
             <h4>1.2 User Information</h4>
             <ul>
                 <li>User IDs, usernames, and discriminators</li>
-                <li>Message content for moderation purposes</li>
+                <li>When Discord provides message content, Arbiter can check text for prohibited phrases, links and repeated posts. It also processes commands, automatic replies and messages selected as response templates. We do not use message content to train AI or machine learning models.</li>
+                <li>Ticket records may identify the requester, staff, channel and ticket status. Transcripts may include text, embeds and attachment links. Configured logs may contain edited or deleted text. Deleted-message recovery can store text, author details, timestamps and attachment links. Private Discord threads are excluded from general edit and delete logs and recovery. Ticket transcripts are separate.</li>
+                <li>Where presence access is enabled, Arbiter checks current availability for ticket reminders, staff listings, moderator coverage and community events. You can cancel a reminder or leave the directory. These choices do not disable all availability checks. We do not keep a history of individual status changes.</li>
+                <li>The dashboard uses Discord sign-in, account identifiers, server memberships and permissions to check access. Dashboard sessions expire after five hours.</li>
                 <li>User roles and permissions</li>
                 <li>Join/leave timestamps</li>
             </ul>
@@ -55,10 +58,10 @@
 
             <h3>3. Data Storage and Security</h3>
             <ul>
-                <li>Data is stored securely using encrypted databases</li>
-                <li>Access to data is limited to bot developers and necessary systems</li>
+                <li>Arbiter encrypts managed JSON data files on its server using AES-256-GCM. Discord hosts its own copies of messages and attachments.</li>
+                <li>Bot operators and systems process stored records. Server staff and others with access to configured Discord channels may see logs, transcripts or recovered messages.</li>
                 <li>We implement appropriate security measures to protect your data</li>
-                <li>Data retention periods vary based on the type of information</li>
+                <li>A matching phrase fragment is eligible for 15 seconds. This limit applies only to detection. Configuration, moderation records, saved templates, tickets and recovery entries may remain beyond 30 days. Closing a ticket does not erase every copy.</li>
             </ul>
 
             <h3>4. Data Sharing</h3>
@@ -72,7 +75,7 @@
             <h3>5. User Rights</h3>
             <ul>
                 <li>Server administrators can request data deletion for their server</li>
-                <li>Users can request information about their personal data</li>
+                <li>Users can request information about their personal data. To request deletion, run <code>/info</code>, choose <strong>Request data deletion</strong> and submit the request. Arbiter stores the account ID, time and reference for manual review. Keep your reference. Filing a request does not immediately erase data or opt you out of future moderation.</li>
                 <li>You have the right to remove Arbiter from your server at any time</li>
             </ul>
 
@@ -93,9 +96,9 @@
             <p>For privacy-related questions or concerns, please contact the bot developer.</p>
 
             <h3>10. Compliance</h3>
-            <p>This Privacy Policy complies with applicable data protection laws including GDPR and CCPA where applicable.</p>
+            <p>You can ask the developer about how your data is handled and exercise your rights under applicable law.</p>
 
-            <p><em>Last updated: December 15, 2024</em></p>
+            <p><em>Last updated January 1, 2027</em></p>
         </div>
     </main>
 
